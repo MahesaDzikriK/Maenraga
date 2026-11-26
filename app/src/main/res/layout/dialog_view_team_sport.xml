@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/dialog_background"
+    android:padding="16dp"
+    tools:ignore="WebViewLayout">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/textViewModalHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/detail_tim_olahraga"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:paddingBottom="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bottom_border"/>
+
+    <!-- Konten Atas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            app:cardCornerRadius="10dp">
+            <ImageView
+                android:id="@+id/imageViewModalLogo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_image_placeholder"/>
+        </androidx.cardview.widget.CardView>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+            <TextView
+                android:id="@+id/textViewModalNama"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nama_tim"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"/>
+            <TextView
+                android:id="@+id/textViewModalNegara"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/negara_asal_td"
+                android:textColor="@android:color/black"/>
+            <TextView
+                android:id="@+id/textViewModalTahun"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tahun_berdiri_td"
+                android:textColor="@android:color/black"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@android:color/darker_gray"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Detail Lanjutan -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:useDefaultMargins="true">
+
+        <TextView
+            android:text="@string/julukan_td"
+            android:textColor="#838181"
+            android:layout_gravity="end"/>
+        <TextView
+            android:id="@+id/textViewModalJulukan"
+            android:text="@string/abcdef"
+            android:textColor="@android:color/black"
+            android:layout_gravity="start"/>
+
+        <TextView
+            android:text="@string/cabang_olahraga_td"
+            android:textColor="#838181"
+            android:layout_gravity="end"/>
+        <TextView
+            android:id="@+id/textViewModalCabang"
+            android:text="@string/abcdef"
+            android:textColor="@android:color/black"
+            android:layout_gravity="start"/>
+
+        <TextView
+            android:text="@string/liga_kompetisi_td"
+            android:textColor="#838181"
+            android:layout_gravity="end"/>
+        <TextView
+            android:id="@+id/textViewModalLiga"
+            android:text="@string/abcdef"
+            android:textColor="@android:color/black"
+            android:layout_gravity="start"/>
+
+        <TextView
+            android:text="@string/pelatih"
+            android:textColor="#838181"
+            android:layout_gravity="end"/>
+        <TextView
+            android:id="@+id/textViewModalPelatih"
+            android:text="@string/abcdef"
+            android:textColor="@android:color/black"
+            android:layout_gravity="start"/>
+
+        <TextView
+            android:text="@string/stadion_kandang_td"
+            android:textColor="#838181"
+            android:layout_gravity="end"/>
+        <TextView
+            android:id="@+id/textViewModalStadion"
+            android:text="@string/abcdef"
+            android:textColor="@android:color/black"
+            android:layout_gravity="start"/>
+    </GridLayout>
+
+    <!-- Deskripsi -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/deskripsi_td"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="16dp"/>
+    <WebView
+        android:id="@+id/webViewModalDeskripsi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"/>
+
+    <!-- Tombol Tutup -->
+    <Button
+        android:id="@+id/buttonModalTutup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tutup"
+        android:textColor="@android:color/white"
+        android:layout_gravity="end"
+        android:layout_marginTop="16dp"
+        app:backgroundTint="#2E7D32"/>
+</LinearLayout>

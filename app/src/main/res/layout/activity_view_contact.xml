@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fitsSystemWindows="true"
+    tools:context=".ViewContactActivity">
+
+    <!-- HEADER SECTION -->
+    <LinearLayout
+        android:id="@+id/header_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentTop="true"
+        android:background="@android:color/white">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <!-- Tombol Kembali (Kiri) -->
+            <ImageButton
+                android:id="@+id/buttonBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/kembali"
+                android:src="@drawable/ic_back" />
+
+            <!-- Judul "Kontak" (Tengah) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="@string/kontak"
+                android:textColor="@android:color/black"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+        <!-- Garis Pemisah -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#000000" />
+    </LinearLayout>
+
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/header_section"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Alamat & Maps -->
+            <LinearLayout android:id="@+id/layoutAlamat" style="@style/ContactRow">
+                <ImageView style="@style/ContactIcon" android:src="@drawable/ic_location"/>
+                <LinearLayout style="@style/ContactTextContainer">
+                    <TextView android:id="@+id/textViewAlamat" style="@style/ContactLabel" android:text="@string/alamat"/>
+                    <TextView android:id="@+id/textViewGmapLink" style="@style/ContactSubLabel" android:text="@string/link_google_maps"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Email & Telepon -->
+            <LinearLayout android:id="@+id/layoutEmail" style="@style/ContactRow">
+                <ImageView style="@style/ContactIcon" android:src="@drawable/ic_contact"/>
+                <LinearLayout style="@style/ContactTextContainer">
+                    <TextView android:id="@+id/textViewEmail" style="@style/ContactLabel" android:text="@string/email"/>
+                    <TextView android:id="@+id/textViewTelepon" style="@style/ContactSubLabel" android:text="@string/telepon"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/sosial_media"
+                android:textColor="@android:color/black"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <!-- Social Media Links -->
+            <LinearLayout android:id="@+id/layoutInstagram" style="@style/ContactRow">
+                <ImageView style="@style/ContactIcon" android:src="@drawable/ic_instagram"/>
+                <LinearLayout style="@style/ContactTextContainer">
+                    <TextView style="@style/ContactLabel" android:text="@string/instagram"/>
+                    <TextView android:id="@+id/textViewInstagramLink" style="@style/ContactSubLabel" android:text="..."/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/layoutYoutube" style="@style/ContactRow">
+                <ImageView style="@style/ContactIcon" android:src="@drawable/ic_youtube"/>
+                <LinearLayout style="@style/ContactTextContainer">
+                    <TextView style="@style/ContactLabel" android:text="@string/youtube"/>
+                    <TextView android:id="@+id/textViewYoutubeLink" style="@style/ContactSubLabel" android:text="..."/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/layoutTiktok" style="@style/ContactRow">
+                <ImageView style="@style/ContactIcon" android:src="@drawable/ic_tiktok"/>
+                <LinearLayout style="@style/ContactTextContainer">
+                    <TextView style="@style/ContactLabel" android:text="@string/tiktok"/>
+                    <TextView android:id="@+id/textViewTiktokLink" style="@style/ContactSubLabel" android:text="..."/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/layoutFacebook" style="@style/ContactRow">
+                <ImageView style="@style/ContactIcon" android:src="@drawable/ic_facebook"/>
+                <LinearLayout style="@style/ContactTextContainer">
+                    <TextView style="@style/ContactLabel" android:text="@string/facebook"/>
+                    <TextView android:id="@+id/textViewFacebookLink" style="@style/ContactSubLabel" android:text="..."/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/layoutThreads" style="@style/ContactRow">
+                <ImageView style="@style/ContactIcon" android:src="@drawable/ic_threads"/>
+                <LinearLayout style="@style/ContactTextContainer">
+                    <TextView style="@style/ContactLabel" android:text="@string/threads"/>
+                    <TextView android:id="@+id/textViewThreadsLink" style="@style/ContactSubLabel" android:text="..."/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/layoutXTwitter" style="@style/ContactRow">
+                <ImageView style="@style/ContactIcon" android:src="@drawable/ic_x_twitter"/>
+                <LinearLayout style="@style/ContactTextContainer">
+                    <TextView style="@style/ContactLabel" android:text="@string/x_twitter"/>
+                    <TextView android:id="@+id/textViewXTwitterLink" style="@style/ContactSubLabel" android:text="..."/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/layoutSnack" style="@style/ContactRow">
+                <ImageView style="@style/ContactIcon" android:src="@drawable/ic_snack_video"/>
+                <LinearLayout style="@style/ContactTextContainer">
+                    <TextView style="@style/ContactLabel" android:text="@string/snack_video"/>
+                    <TextView android:id="@+id/textViewSnackLink" style="@style/ContactSubLabel" android:text="..."/>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="8dp"
+    android:layout_marginStart="4dp"
+    android:layout_marginEnd="4dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@android:color/white">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Header: Username & Tanggal -->
+        <LinearLayout
+            android:id="@+id/header_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@+id/btn_hapus"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_username"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@android:color/black"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="Username Pengguna" />
+
+            <TextView
+                android:id="@+id/tv_timestamp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@android:color/darker_gray"
+                android:textSize="11sp"
+                tools:text="12 Okt 2025 | 10:30 WIB" />
+        </LinearLayout>
+
+        <!-- Tombol Hapus (Kecil di Pojok Kanan Atas) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_hapus"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:text="@string/hapus"
+            android:textColor="#D32F2F"
+            android:textSize="11sp"
+            android:padding="0dp"
+            android:minWidth="0dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            app:rippleColor="#FFCDD2" />
+
+        <!-- Konten Komentar -->
+        <TextView
+            android:id="@+id/tv_comment_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/header_container"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="2dp"
+            android:textColor="@android:color/black"
+            android:textSize="14sp"
+            tools:text="Ini adalah isi komentar yang lebih rapi seperti tampilan di dashboard. Sangat nyaman dibaca." />
+
+        <!-- Judul Berita (Khusus AllCommentActivity) -->
+        <TextView
+            android:id="@+id/tv_news_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_comment_content"
+            android:layout_marginTop="8dp"
+            android:textColor="#2E7D32"
+            android:textSize="11sp"
+            android:textStyle="italic"
+            tools:text="pada: Judul Berita Terkait"
+            android:visibility="gone"
+            tools:visibility="visible"/>
+
+        <!-- Tombol Balas (Khusus ViewNewsActivity) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_balas"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_below="@id/tv_news_title"
+            android:layout_marginTop="4dp"
+            android:layout_alignParentEnd="true"
+            android:text="Balas"
+            android:textSize="11sp"
+            android:textColor="#1976D2"
+            android:padding="0dp"
+            android:minWidth="0dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"/>
+
+        <!-- View Dummy untuk Label  -->
+        <TextView
+            android:id="@+id/tv_label_komentar"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone"/>
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

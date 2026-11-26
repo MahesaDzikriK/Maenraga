@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="dark_green">#2E7D32</color>
+    <color name="colorLink">#2E7D32</color>
+    <color name="colorLoginButton">#2E7D32</color>
+    <color name="status_active_background">#E8F5E9</color> <!-- Hijau muda -->
+    <color name="status_active_text">#2E7D32</color>       <!-- Hijau tua -->
+    <color name="status_inactive_background">#F5F5F5</color> <!-- Abu-abu muda -->
+    <color name="status_inactive_text">#616161</color>     <!-- Abu-abu tua -->
+    <color name="light_gray_background">#F5F5F5</color>
+    <color name="light_green_background">#E8F5E9</color>
+    <color name="dark_green_text">#1B5E20</color>
+</resources>

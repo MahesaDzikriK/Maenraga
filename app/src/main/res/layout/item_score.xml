@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@android:color/white"
+    android:layout_marginBottom="12dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Info Pertandingan -->
+        <LinearLayout
+            android:id="@+id/scoreInfoContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@+id/buttonContainer"
+            android:orientation="vertical"
+            android:layout_marginEnd="16dp">
+
+            <TextView
+                android:id="@+id/textViewJudulPertandingan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Judul Pertandingan"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/textViewTimA"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    tools:text="Tim A"
+                    android:textColor="@android:color/black"
+                    android:gravity="center"
+                    android:background="@drawable/card_green_background"
+                    android:padding="8dp"/>
+
+                <TextView
+                    android:id="@+id/textViewSkorA"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="0"
+                    android:textColor="@android:color/black"
+                    android:background="@drawable/edit_text_border"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="4dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/strip"/>
+
+                <TextView
+                    android:id="@+id/textViewSkorB"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="0"
+                    android:textColor="@android:color/black"
+                    android:background="@drawable/edit_text_border"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="8dp"/>
+
+                <TextView
+                    android:id="@+id/textViewTimB"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    tools:text="Tim B"
+                    android:textColor="@android:color/black"
+                    android:gravity="center"
+                    android:background="@drawable/card_green_background"
+                    android:padding="8dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+                <TextView
+                    android:id="@+id/textViewTanggal"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    tools:text="hh/bb/tttt"
+                    android:textColor="@android:color/black"
+                    android:textSize="12sp"/>
+                <TextView
+                    android:id="@+id/textViewStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="Status"
+                    android:textColor="@android:color/black"
+                    android:textSize="12sp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingTop="2dp"
+                    android:paddingBottom="2dp"
+                    android:background="@drawable/chip_background_grey"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Tombol Aksi -->
+        <LinearLayout
+            android:id="@+id/buttonContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true">
+
+            <Button
+                android:id="@+id/buttonLihat"
+                android:layout_width="85dp"
+                android:layout_height="35dp"
+                android:text="@string/lihat"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                app:backgroundTint="#2196F3"/>
+            <Button
+                android:id="@+id/buttonEdit"
+                android:layout_width="85dp"
+                android:layout_height="35dp"
+                android:text="@string/edit"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                app:backgroundTint="#FF9800"/>
+            <Button
+                android:id="@+id/buttonHapus"
+                android:layout_width="85dp"
+                android:layout_height="35dp"
+                android:text="@string/hapus"
+                android:textColor="@android:color/white"
+                android:textSize="12sp"
+                app:backgroundTint="#F44336"/>
+        </LinearLayout>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>
+

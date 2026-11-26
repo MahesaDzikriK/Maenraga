@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"
+    android:fitsSystemWindows="true"
+    tools:context=".EditNewsActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="80dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/textViewHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/edit_berita"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@android:color/black" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/judul_berita"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/black"/>
+
+            <EditText android:id="@+id/editTextNewsTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/judul_berita"
+                android:background="@drawable/edit_text_border"
+                android:textColor="@android:color/black"
+                android:textColorHint="@android:color/darker_gray"
+                android:padding="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/gambar_1_utama"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/black"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonPickImage1"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                app:cornerRadius="10dp"
+                app:backgroundTint="#2E7D32"
+                android:textColor="@android:color/white"
+                android:text="@string/pilih_file" />
+
+            <ImageView
+                android:id="@+id/imageViewPreview1"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/caption_gambar_1"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/black"/>
+
+            <EditText android:id="@+id/editTextCaption1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/caption_gambar_1"
+                android:background="@drawable/edit_text_border"
+                android:textColor="@android:color/black"
+                android:textColorHint="@android:color/darker_gray"
+                android:padding="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/gambar_2"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/black"/>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonPickImage2"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                app:cornerRadius="10dp"
+                app:backgroundTint="#2E7D32"
+                android:textColor="@android:color/white"
+                android:text="@string/pilih_file"/>
+
+            <ImageView
+                android:id="@+id/imageViewPreview2"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"
+                tools:visibility="visible"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/gambar_3"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/black"/>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonPickImage3"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                app:cornerRadius="10dp"
+                app:backgroundTint="#2E7D32"
+                android:textColor="@android:color/white"
+                android:text="@string/pilih_file"/>
+            <ImageView
+                android:id="@+id/imageViewPreview3"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"
+                tools:visibility="visible"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/kategori"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/black"/>
+            <Spinner
+                android:id="@+id/spinnerCategories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_text_border"
+                android:padding="8dp"
+                android:minHeight="48dp"/>
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupCategories"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tag"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/black"/>
+            <Spinner
+                android:id="@+id/spinnerTags"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edit_text_border"
+                android:padding="8dp"
+                android:minHeight="48dp"/>
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupTags"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"/>
+
+            <LinearLayout
+                android:id="@+id/statusContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/status"
+                    android:layout_marginTop="16dp"
+                    android:textColor="@android:color/black"/>
+                <Spinner
+                    android:id="@+id/spinnerStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/edit_text_border"
+                    android:padding="8dp"
+                    android:minHeight="48dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/konten_berita"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/black"/>
+            <EditText
+                android:id="@+id/editTextContent"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:hint="@string/konten_berita"
+                android:gravity="top"
+                android:background="@drawable/edit_text_border"
+                android:textColor="@android:color/black"
+                android:textColorHint="@android:color/darker_gray"
+                android:padding="12dp"
+                android:inputType="textMultiLine"
+                android:scrollbars="vertical"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/quote"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/black"/>
+
+            <EditText
+                android:id="@+id/editTextQuote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/quote"
+                android:background="@drawable/edit_text_border"
+                android:textColor="@android:color/black"
+                android:textColorHint="@android:color/darker_gray"
+                android:padding="12dp"
+                android:inputType="textMultiLine"
+                android:maxLines="4"
+                android:scrollbars="vertical"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/button_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:elevation="4dp"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/buttonCancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/batal"
+            android:backgroundTint="#FFC107"
+            android:textColor="@android:color/white"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/buttonSave"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/simpan"
+            android:backgroundTint="#2E7D32"
+            android:textColor="@android:color/white"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+

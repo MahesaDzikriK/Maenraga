@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="facebook">Facebook</string>
+    <string name="tiktok">Tiktok</string>
+    <string name="youtube">Youtube</string>
+    <string name="instagram">Instagram</string>
+    <string name="tim_dan_partner">Tim dan Partner</string>
+    <string name="isi_form_di_bawah_ini_untuk_menambah_informasi_tim">*Isi form di bawah ini untuk menambah informasi tim.</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="departemen">Departemen</string>
+    <string name="jabatan">Jabatan</string>
+    <string name="url_linkedin">URL LinkedIn</string>
+    <string name="bio_singkat">Bio Singkat</string>
+    <string name="_0">0</string>
+    <string name="cari_anggota">Cari Anggota ...</string>
+    <string name="tidak_ada_anggota">Tidak Ada Anggota.</string>
+    <string name="tim_a">Tim A</string>
+    <string name="tutup">Tutup</string>
+    <string name="tim_b">Tim B</string>
+    <string name="edit_skor_pertandingan">Edit Skor Pertandingan</string>
+    <string-array name="status_pertandingan_array">
+        <item>Mendatang</item>
+        <item>Live</item>
+        <item>Selesai</item>
+    </string-array>
+    <string name="edit_pertandingan">Edit Pertandingan</string>
+    <string name="tambah_cabang_olahraga">Tambah Cabang Olahraga</string>
+    <string name="cari_nama_tim">Cari nama tim ...</string>
+    <string name="nama_tim">Nama Tim</string>
+    <string name="negara">Negara</string>
+    <string name="cari_cabang_olahraga">Cari cabang olahraga</string>
+    <string name="tahun_berdiri">Tahun Berdiri</string>
+    <string name="abcdef">Abcdef</string>
+    <string name="olahraga">Olahraga</string>
+    <string name="cabang">Cabang</string>
+    <string name="tim">Tim</string>
+    <string name="cari_nama_kategori_video">Cari nama kategori video</string>
+    <string name="ketik_judul_kategori_video">Ketik judul kategori video</string>
+    <string name="link_video">Link video</string>
+    <string name="judul_video">Judul Video</string>
+    <string name="jumlah_video_0">Jumlah video : 0</string>
+    <string name="contoh_https_www_youtube_com_xxxxxxxxx">*Contoh: https://www.youtube.com/xxxxxxxxx</string>
+    <string name="https">https://...</string>
+    <string name="pilih_kategori">Pilih kategori</string>
+    <string name="ketik_judul_video">Ketik judul video</string>
+    <string name="judul_video_olahraga">Judul Video Olahraga</string>
+    <string name="cari_komentar">Cari komentar ...</string>
+    <string name="tidak_ada_komentar">Tidak ada komentar</string>
+    <string name="komentar_td">Komentar :</string>
+    <string name="belum_ada_komentar">Belum ada komentar.</string>
+    <string name="kirim">Kirim</string>
+    <string name="masukan_komentar">Masukan Komentar</string>
+    <string name="muat_komentar_lainnya">Muat Komentar Lainnya</string>
+    <string name="status_artikel">Status Artikel</string>
+    <string name="menunggu_npersetujuan">Menunggu\nPersetujuan</string>
+    <string name="publish">Publish</string>
+    <string name="draft">Draft</string>
+    <string name="status_artikel_keseluruhan">Status Artikel Keseluruhan</string>
+    <string name="status_artikel_saya">Status Artikel Saya</string>
+    <string name="komentar_terbaru">Komentar Terbaru</string>
+    <string name="berita_terbaru">Berita Terbaru</string>
+
+</resources>

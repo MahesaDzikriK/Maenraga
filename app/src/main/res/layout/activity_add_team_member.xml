@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"
+    android:fitsSystemWindows="true"
+    tools:context=".AddTeamMemberActivity">
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/header_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tim_dan_partner"
+                android:textColor="@android:color/black"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+            <ImageButton
+                android:id="@+id/buttonBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_back"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/kembali" />
+        </RelativeLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="8dp"
+            android:background="#000000" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/isi_form_di_bawah_ini_untuk_menambah_informasi_tim"
+            android:textStyle="italic" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/buttonSave"
+        android:layout_below="@id/header_section"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Isi Form Anda Mulai Dari Sini -->
+            <TextView style="@style/FormLabel" android:text="@string/nama_lengkap"/>
+            <EditText android:id="@+id/editTextNamaLengkap" style="@style/EditTextSingleLine" android:hint="@string/ketik_disini"/>
+
+            <TextView style="@style/FormLabel" android:text="@string/email"/>
+            <EditText android:id="@+id/editTextEmail" style="@style/EditTextSingleLine" android:inputType="textEmailAddress" android:hint="@string/ketik_disini"/>
+
+            <TextView style="@style/FormLabel" android:text="@string/departemen"/>
+            <EditText android:id="@+id/editTextDepartemen" style="@style/EditTextSingleLine" android:hint="@string/ketik_disini"/>
+
+            <TextView style="@style/FormLabel" android:text="@string/jabatan"/>
+            <EditText android:id="@+id/editTextJabatan" style="@style/EditTextSingleLine" android:hint="@string/ketik_disini"/>
+
+            <TextView style="@style/FormLabel" android:text="@string/url_linkedin"/>
+            <EditText android:id="@+id/editTextLinkedin" style="@style/EditTextSingleLine" android:hint="@string/ketik_disini"/>
+
+            <TextView style="@style/FormLabel" android:text="@string/bio_singkat"/>
+            <EditText android:id="@+id/editTextBio" style="@style/EditTextMultiLine" android:hint="@string/ketik_disini"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="8dp">
+                    <TextView
+                        style="@style/FormLabel"
+                        android:text="@string/urutan_tampil"/>
+                    <EditText
+                        android:id="@+id/editTextUrutan"
+                        style="@style/EditTextSingleLine"
+                        android:inputType="number"
+                        android:hint="@string/_0"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+                    <TextView
+                        style="@style/FormLabel"
+                        android:text="@string/status"/>
+                    <Spinner
+                        android:id="@+id/spinnerStatus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/edit_text_border"
+                        android:padding="8dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView style="@style/FormLabel" android:text="@string/gambar_1"/>
+            <ImageView
+                android:id="@+id/imageViewFoto"
+                style="@style/ImagePreview"
+                android:src="@drawable/ic_image_placeholder"/>
+            <Button
+                android:id="@+id/buttonPickImage"
+                style="@style/ButtonPilihFile"
+                android:text="@string/pilih_file"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Tombol Simpan -->
+    <Button
+        android:id="@+id/buttonSave"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:padding="12dp"
+        android:textColor="@android:color/white"
+        android:text="@string/simpan"
+        app:backgroundTint="#2E7D32"
+        app:cornerRadius="12dp" />
+</RelativeLayout>
+
